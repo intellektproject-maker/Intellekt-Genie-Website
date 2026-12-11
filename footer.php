@@ -34,6 +34,7 @@
                       <li class="py-2"><a href="company-profile.php" class="text-decoration-none  qiuck-links"> <i class="fas fa-chevron-right me-2 text-primary"></i>Company</a></li>
                       <li class="py-2"><a href="programmes.php" class="text-decoration-none  qiuck-links"> <i class="fas fa-chevron-right me-2 text-primary"></i>Resources</a></li>
                       <li class="py-2"><a href="contact-us.php" class="text-decoration-none  qiuck-links"> <i class="fas fa-chevron-right me-2 text-primary"></i>Contact</a></li>
+                      <li class="py-2"><a href="privacy-policy.php" class="text-decoration-none  qiuck-links"> <i class="fas fa-chevron-right me-2 text-primary"></i>Privacy Policy</a></li>
                   </ul>
 
               </div>
